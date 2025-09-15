@@ -1,0 +1,29 @@
+# Demo Tenant Configuration
+# Example configuration for a limited demo user
+
+id: "demo"
+name: "Demo User"
+
+# API keys for this tenant
+apiKeys:
+  - "sk-demo-12345678901234567890123456789012"
+  - "demo-api-key-2024"
+
+# Limited providers for demo
+allowedProviders:
+  - "openai"
+
+# Conservative quotas for demo usage
+quotas:
+  requestsPerHour: 100
+  tokensPerHour: 10000
+  costPerHour: 5.00
+
+# Simple routing policy
+routingPolicy:
+  strategy: "round_robin"
+  failoverEnabled: false
+  maxRetries: 1
+
+# Enable this tenant
+enabled: true
